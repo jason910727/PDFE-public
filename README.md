@@ -1,5 +1,5 @@
 # PDFE-public
-研發處-新聞下載工具
+研發處-PDF編輯工具
 一般使用者請到右側/上方的 Releases 下載最新版：
 
 下載網址：https://github.com/jason910727/PDFE-public/releases/latest
